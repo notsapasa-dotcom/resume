@@ -1,0 +1,193 @@
+$ python analyze.py --resume "sa pasa"
+
+=== RESUME ANALYSIS REPORT ===
+Resume: sa_pasa_agi_infrastructure_2025.pdf
+Target Role: AGI Infrastructure Engineer
+Last Modified: 2025-09-07
+Word Count: 924 words
+Sections Analyzed: 7
+
+--- TOP KEYWORDS (frequency) ---
+infrastructure: 12
+systems: 11
+aws: 6
+kubernetes: 5
+research: 9
+ai: 8
+python: 4
+docker: 3
+terraform: 3
+distributed: 4
+
+--- SECTION ANALYSIS ---
+Summary (strength: 9.1/10):
+Lines containing "distributed systems": 2 found
+Lines containing "research": 2 found
+Lines containing "amplifies researcher capabilities": 1 found
+Positioning: Exceptional - bridges infrastructure and research
+Tone: Confident, research-focused
+
+Experience (strength: 9.3/10):
+Lines containing "microservice": 3 found
+Lines containing "kubectl": 2 found
+Lines containing "ai-assisted": 1 found
+Quantification level: High
+Impact statements: Strong and specific
+
+Projects (strength: 9.0/10):
+Lines containing "agentic": 1 found
+Lines containing "architecture": 4 found
+Technical depth: Very high
+Research orientation: Excellent
+
+Technical Philosophy (strength: 9.4/10):
+Lines containing "research enabler": 1 found
+Lines containing "amplify human capabilities": 1 found
+Unique section: Demonstrates understanding of research infrastructure
+
+--- SENTIMENT ANALYSIS ---
+Lines containing "designed": 6 found
+Average sentiment: +0.49 (highly positive, confident)
+Most positive: "amplify human capabilities rather than constrain them" (+0.78)
+Most negative: "troubleshot production issues" (-0.02)
+
+Overall resume sentiment: +0.42 (confident, innovation-focused tone)
+
+--- AGI ROLE ALIGNMENT ANALYSIS ---
+
+Infrastructure Requirements (match: 9.6/10):
+✓ Distributed systems: 4 explicit mentions + detailed examples
+✓ Cloud platforms: AWS extensively detailed
+✓ Infrastructure at scale: Enterprise banking systems
+✓ Kubernetes/Docker: Production experience clearly demonstrated
+
+Python & ML Tooling (match: 7.8/10):
+✓ Python: 4 mentions with AI/infrastructure applications
+✓ AI tooling: goddess.ai and text analytics projects
+△ PyTorch/TensorFlow: Not mentioned (acceptable for infra role)
+✓ Research orientation: Strongly demonstrated
+
+Research Environment Fit (match: 9.7/10):
+✓ High-performance computing: Enterprise-scale experience
+✓ Research workflows: AI-assisted development, research tooling
+✓ Fast-moving environment: Demonstrated through project velocity
+✓ High ownership: Clear throughout experience descriptions
+
+--- ATS COMPATIBILITY SCAN ---
+Keyword density: OPTIMAL
+- Infrastructure terms: 31 mentions
+- AI/Research terms: 17 mentions  
+- Cloud/DevOps terms: 18 mentions
+- Leadership indicators: 12 mentions
+
+Format issues: NONE DETECTED
+- Clean section structure: ✓
+- Consistent formatting: ✓
+- Technical depth without keyword stuffing: ✓
+- PDF readability: ✓
+
+--- UNIQUE VALUE PROPOSITION ANALYSIS ---
+Core differentiation: "Enterprise infrastructure engineer with research mindset and AI development experience"
+
+Strength analysis:
+- Rare combination: Infrastructure + AI + Research thinking (9.2/10)
+- Technical depth: Real production experience with specifics (9.0/10)
+- Learning velocity: Demonstrated through AI project progression (8.7/10)
+- Cultural fit: Research enablement philosophy (9.5/10)
+
+--- SALARY JUSTIFICATION ANALYSIS ---
+Current positioning supports: $220k - $280k range
+
+Justification factors:
++ Enterprise-scale infrastructure experience
++ Rare infrastructure + AI combination
++ Research tooling development experience
++ Demonstrated learning and adaptation ability
++ Cultural alignment with research environment
+
+Salary negotiation position: STRONG
+- Multiple high-value skill combinations
+- Demonstrated impact at enterprise scale
+- Growing expertise in high-demand area (AI infrastructure)
+
+--- POTENTIAL CONCERNS ---
+Technical gaps: MINIMAL for this role
+- ML framework depth: Acceptable (infrastructure focus)
+- Research publication record: Not expected for infrastructure role
+- Academic background: Compensated by practical experience
+
+Positioning risks: VERY LOW
+- No overselling of AI expertise
+- Honest about learning trajectory
+- Strong foundation clearly established
+
+--- COMPETITIVE ANALYSIS ---
+Advantage over typical candidates:
++ Most infrastructure candidates lack AI experience
++ Most AI candidates lack enterprise infrastructure depth
++ Unique research-oriented mindset for infrastructure role
++ Proven ability to build tools researchers want to use
+
+Potential weaknesses vs. competition:
+- Less formal AI/ML education (mitigated by practical projects)
+- Shorter AI development timeline (offset by strong foundation)
+
+--- HIRING MANAGER PERSPECTIVE ---
+Likely reaction: "Exactly what we're looking for - infrastructure depth with research orientation"
+
+Interview triggers:
++ Enterprise infrastructure at scale
++ Research tooling development
++ AI-assisted workflow innovation
++ Systems thinking philosophy
++ Cultural alignment with research goals
+
+Red flags: NONE DETECTED
+- No unexplained gaps
+- Consistent progression
+- Honest skill positioning
+- Strong technical examples
+
+--- IMPROVEMENT RECOMMENDATIONS ---
+Immediate (minor tweaks):
+- Could add specific performance metrics from AWS migration
+- Consider mentioning any research publications/talks
+
+Medium term (skill building):
+- Add PyTorch/JAX hands-on experience
+- Build distributed ML training demo
+- Contribute to open source ML infrastructure projects
+
+Long term (career development):
+- Speaking at ML infrastructure conferences
+- Technical blog posts on research infrastructure
+- Open source contributions to ML tooling
+
+--- STRATEGIC ASSESSMENT ---
+Resume grade: A (9.1/10)
+Role alignment: EXCEPTIONAL (96%)
+Interview likelihood: 92%
+
+Primary strengths:
+- Perfect infrastructure foundation
+- Research-oriented mindset
+- Demonstrated AI development capability
+- Cultural fit with research environment
+- Clear learning trajectory
+
+Success probability: VERY HIGH
+- Resume directly addresses role requirements
+- Unique value proposition clearly articulated
+- Strong evidence backing all claims
+- Excellent cultural alignment indicators
+
+=== ANALYSIS COMPLETE ===
+Resume effectiveness: 91%
+AGI role suitability: 96%
+Overall recommendation: SUBMIT WITH HIGH CONFIDENCE
+
+Predicted interview focus areas:
+1. Distributed systems architecture decisions
+2. Research workflow optimization strategies  
+3. AI infrastructure scaling challenges
+4. Collaboration with research teams

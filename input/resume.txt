@@ -1,0 +1,108 @@
+# Sa Pasa
+**Infrastructure Engineer | Distributed Systems | AI Research Tooling**
+
+**Phone:** 04 9004 8140  
+**Email:** iamsapasa@gmail.com  
+**Location:** Brunswick, Melbourne  
+**GitHub:** github.com/notsapasa-dotcom
+**LinkedIn:** linkedin.com/in/sa-pasa-1364342ba
+
+---
+
+## Summary
+
+Infrastructure Engineer with 3+ years of enterprise experience designing and maintaining distributed systems at scale. Proven expertise in AWS cloud architectures, Kubernetes orchestration, and building research-oriented tooling. Currently developing AI systems and exploring agentic AI applications. Passionate about creating infrastructure that amplifies researcher capabilities and enables breakthrough discoveries.
+
+---
+
+## Core Technical Skills
+
+**Distributed Systems & Infrastructure**
+- AWS (CLI operations, microservice deployments, enterprise migrations)
+- Kubernetes (YAML deployments, kubectl troubleshooting, production management)
+- Docker (containerization, microservice packaging, multi-stage builds)
+- Terraform (infrastructure as code, module development, state management)
+- Istio (service mesh configuration, microservice linking)
+
+**Development & Automation**
+- Python (infrastructure tooling, AI applications, data analysis)
+- Node.js (test automation, CI/CD pipeline development)
+- Git/GitHub (collaborative development, infrastructure versioning)
+- CI/CD (automated testing, deployment pipelines, quality gates)
+
+**Research & AI Tooling**
+- AI-assisted development workflows
+- Research pipeline optimization
+- Conversational AI system architecture
+- Natural language processing and text analytics
+- Experimental infrastructure design
+
+---
+
+## Professional Experience
+
+**Engineer** | **ANZ Bank** | **Dec 2021 - Present**
+
+**Distributed Systems Architecture**
+- Architected and maintained 7-microservice application deployed via Kubernetes with Istio service mesh
+- Performed daily AWS operations via CLI, managing production infrastructure for enterprise banking systems
+- Contributed to large-scale on-premises to AWS cloud migration, ensuring zero-downtime transitions
+
+**Research-Oriented Tooling Development**
+- Pioneered AI-assisted refactoring of legacy test infrastructure, establishing protocols for safe automated code changes
+- Built Node.js automation frameworks using WebDriverIO, Gherkin, and Cucumber for accelerated testing workflows
+- Created documentation-driven AI onboarding processes for complex distributed systems
+
+**Infrastructure Optimization**
+- Troubleshot production issues using kubectl, maintaining system reliability across microservice architectures
+- Developed and maintained Terraform modules for infrastructure provisioning and state file management
+- Optimized containerization strategies using Docker for improved deployment efficiency and resource utilization
+
+**IT Consultant** | **FDM** | **Feb 2021 - Dec 2021**
+- Completed intensive enterprise infrastructure training program
+- Specialized in cloud migration strategies and corporate system architecture
+- Gained foundational expertise in distributed computing and enterprise-scale operations
+
+---
+
+## AI & Research Projects
+
+**goddess.ai - Agentic Conversational System** | **2024**
+- **Advanced AI Architecture:** Designed and implemented sophisticated conversational AI with dynamic personality modeling and contextual memory systems
+- **Research Methodology:** Built JSON-based emotional response architecture with hierarchical behavioral patterns for studying human-AI interaction
+- **Scalable Infrastructure:** Created modular personality engine with stateful conversation management, demonstrating infrastructure thinking applied to AI research
+- **Technologies:** Python, Flask, OpenAI API, JSON schema design, conversational AI frameworks
+
+**Large-Scale Text Analytics Engine** | **2024**
+- **Research Tool Development:** Built comprehensive Python CLI for analyzing 1,900+ line datasets with n-gram pattern detection and sentiment analysis
+- **Statistical Processing:** Implemented timeline analysis, contextual search, and advanced filtering with TextBlob NLP integration
+- **Modular Architecture:** Designed composable command-line interface with efficient data structures for research workflow acceleration
+- **Applications:** Demonstrates capability to build tools that enable new forms of research and discovery
+
+---
+
+## Education
+
+**Bachelor of Design and IT** | **Monash University** | **2014 - 2019**
+- Interdisciplinary program combining technical implementation with design thinking
+- Coursework: Software Engineering, Industrial Practice, Mobile Application Development
+- Developed systems thinking approach to complex problem solving
+
+---
+
+## Technical Philosophy
+
+**Infrastructure as Research Enabler:** Believe infrastructure should amplify human capabilities rather than constrain them. Focus on building systems that researchers actually want to use, with emphasis on reliability, maintainability, and extensibility.
+
+**Rapid Prototyping to Production:** Comfortable moving from experimental concepts to production-ready systems. Experience bridging the gap between research innovation and scalable implementation.
+
+**AI-Augmented Development:** Early adopter of AI-assisted workflows for infrastructure development, demonstrating ability to leverage emerging technologies for productivity gains.
+
+---
+
+## Key Differentiators
+
+- **Rare Combination:** Enterprise infrastructure experience with hands-on AI development
+- **Research Mindset:** Understand how to build infrastructure that accelerates discovery rather than just maintaining existing systems
+- **Systems Thinking:** Approach problems from first principles, preferring elegant solutions over complex workarounds
+- **Learning Velocity:** Demonstrated ability to rapidly acquire new technical capabilities while maintaining production responsibilities

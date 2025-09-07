@@ -1,0 +1,53 @@
+# Cover Letter - AGI Infrastructure Engineer
+
+**Sa Pasa**  
+iamsapasa@gmail.com  
+04 9004 8140  
+
+**Ross Gordon**  
+ross.gordon@s2m.com.au  
+AGI Infrastructure Engineer Position  
+
+---
+
+Dear Ross,
+
+I'm writing about the Infrastructure/Systems Engineer role at your AGI Lab. Your approach to building systems that reason, act, and persist over time aligns perfectly with my experience building scalable infrastructure and my growing interest in agentic AI systems.
+
+**Infrastructure Foundation**
+
+I've spent the last 3+ years at ANZ building and maintaining distributed systems at enterprise scale. This includes managing a 7-microservice application deployed via Kubernetes, linked through Istio service mesh, and running on AWS infrastructure. I work daily with kubectl for troubleshooting, maintain Terraform modules for infrastructure as code, and have contributed to large-scale on-premises to AWS migrations.
+
+What differentiates my approach is a focus on building systems that resist brittleness. I believe in the path of least resistance - creating clean, readable, maintainable infrastructure that scales naturally rather than requiring constant intervention.
+
+**Research-Oriented Tooling**
+
+Your emphasis on building tools that accelerate experimentation resonates with my recent work. I've pioneered AI-assisted refactoring of legacy test infrastructure at ANZ, establishing protocols for safe automated code changes in production environments. This involved creating documentation-driven workflows that allow AI agents to understand complex systems and make reliable modifications.
+
+I've also built research tools independently, including a conversational AI system (goddess.ai) with sophisticated personality modeling and a Python CLI tool for large-scale text analysis. These projects demonstrate my ability to move beyond maintenance into building systems that enable new capabilities.
+
+**Technical Alignment**
+
+Your requirements align well with my hands-on experience:
+- **Distributed systems**: Daily work with microservice architectures, service mesh networking, and container orchestration
+- **Cloud platforms**: AWS operations via CLI, infrastructure automation, and production troubleshooting
+- **Python development**: Recently accelerated my Python skills through AI development projects
+- **Containerization**: Docker is a standard tool in my workflow for building and deploying microservices
+- **CI/CD**: Experience with Node.js-based automation pipelines and deployment processes
+
+**Why This Opportunity**
+
+Your lab's focus on "capability over credentials" appeals to me because I learn by building. My recent transition into AI development has been hands-on - creating working systems rather than just studying theory. The opportunity to build the infrastructure backbone for agentic AI research represents exactly the kind of foundational work I want to be doing.
+
+I'm particularly drawn to the collaborative aspect of working directly with researchers. My experience at ANZ has taught me that the best infrastructure emerges from understanding how researchers actually work, then building systems that amplify their capabilities rather than constraining them.
+
+**Fast-Moving Environment**
+
+Your mention of a "fast-moving, exploratory setting with high degree of ownership" describes exactly the kind of environment where I thrive. I prefer building new capabilities over maintaining existing ones, and I'm comfortable with the ambiguity that comes with working at the edge of what's possible.
+
+I'm confident that my infrastructure experience, combined with my demonstrated ability to rapidly develop new technical capabilities, would enable me to contribute immediately to your cognition stack while growing alongside your research breakthroughs.
+
+I'd welcome the opportunity to discuss how my background in scalable systems and emerging AI development can support your lab's ambitious goals.
+
+Sincerely,  
+Sa Pasa
